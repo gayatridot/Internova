@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 6 - Mini HTML Project</title>
+</head>
+<body>
+    <!-- Semantic Header & Nav -->
+    <header>
+        <h1>My Personal Portfolio</h1>
+        <p><i>Web Development Intern | HTML5 Beginner</i></p>
+        <nav>
+            <a href="#about">About</a> |
+            <a href="#skills">Skills</a> |
+            <a href="#tasks">Week 1 Tasks</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- Main Section -->
+    <main>
+        <!-- About Section with Image & Formatting -->
+        <section id="about">
+            <h2>About Me</h2>
+            <img src="MyProfileImg.jpg" 
+                 alt="Profile placeholder photo" 
+                 width="140" 
+                 height="140">
+            <p>
+                Hi! I am a computer engineering student learning <b>web development</b>. 
+                This mini project brings together everything I practiced in <u>Week 1</u> using pure HTML5.
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- Skills Section with Lists -->
+        <section id="skills">
+            <h2>My Skills</h2>
+            <ul>
+                <li>Web Basics
+                    <ol>
+                        <li>HTML5 Structure</li>
+                        <li>Forms and Tables</li>
+                        <li>Semantic Elements</li>
+                    </ol>
+                </li>
+                <li>Tools
+                    <ul>
+                        <li>VS Code</li>
+                        <li>Google Chrome</li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <!-- Week 1 Summary Table -->
+        <section id="tasks">
+            <h2>Week 1 Assignment Progress</h2>
+            <table border="1" cellpadding="6" cellspacing="0">
+                <tr>
+                    <th>Task</th>
+                    <th>Topic</th>
+                    <th>File</th>
+                </tr>
+                <tr>
+                    <td>Task 1</td>
+                    <td>Document Structure</td>
+                    <td><a href="task1.html">Open</a></td>
+                </tr>
+                <tr>
+                    <td>Task 2</td>
+                    <td>Text Formatting</td>
+                    <td><a href="task2.html">Open</a></td>
+                </tr>
+                <tr>
+                    <td>Task 3</td>
+                    <td>Links, Images, Lists & Tables</td>
+                    <td><a href="task3.html">Open</a></td>
+                </tr>
+                <tr>
+                    <td>Task 4</td>
+                    <td>Student Registration Form</td>
+                    <td><a href="task4.html">Open</a></td>
+                </tr>
+                <tr>
+                    <td>Task 5</td>
+                    <td>Semantic HTML</td>
+                    <td><a href="task5.html">Open</a></td>
+                </tr>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- Contact Form -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form action="#" method="post">
+                <p>
+                    <label for="cname">Name:</label><br>
+                    <input type="text" id="cname" name="cname" required>
+                </p>
+                <p>
+                    <label for="cemail">Email:</label><br>
+                    <input type="email" id="cemail" name="cemail" required>
+                </p>
+                <p>
+                    <label for="cmsg">Message:</label><br>
+                    <textarea id="cmsg" name="cmsg" rows="3" cols="35" required></textarea>
+                </p>
+                <p>
+                    <input type="submit" value="Send">
+                    <input type="reset" value="Clear">
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <hr>
+
+    <!-- Semantic Footer -->
+    <footer>
+        <p>&copy; 2026 Personal Portfolio | Built with HTML5</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 4 - Student Registration Form</title>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    <p>Fill out the details below to register.</p>
+
+    <form action="#" method="post">
+        <p>
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+        </p>
+
+        <p>
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+        </p>
+
+        <p>
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone" placeholder="Enter 10-digit number" required>
+        </p>
+
+        <p>
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob" required>
+        </p>
+
+        <!-- Radio Buttons -->
+        <p>
+            Gender:<br>
+            <input type="radio" id="male" name="gender" value="Male" required>
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label>
+
+            <input type="radio" id="other" name="gender" value="Other">
+            <label for="other">Other</label>
+        </p>
+
+        <!-- Dropdown Menu -->
+        <p>
+            <label for="course">Select Course:</label><br>
+            <select id="course" name="course" required>
+                <option value="">-- Select a Course --</option>
+                <option value="web">Web Development</option>
+                <option value="python">Python Programming</option>
+                <option value="java">Java Development</option>
+                <option value="uiux">UI/UX Design</option>
+            </select>
+        </p>
+
+        <!-- Checkboxes -->
+        <p>
+            Skills Known:<br>
+            <input type="checkbox" id="html" name="skills" value="HTML">
+            <label for="html">HTML</label>
+
+            <input type="checkbox" id="css" name="skills" value="CSS">
+            <label for="css">CSS</label>
+
+            <input type="checkbox" id="js" name="skills" value="JavaScript">
+            <label for="js">JavaScript</label>
+        </p>
+
+        <!-- Address -->
+        <p>
+            <label for="address">Address:</label><br>
+            <textarea id="address" name="address" rows="4" cols="35" placeholder="Enter your address"></textarea>
+        </p>
+
+        <!-- Submit & Reset Buttons -->
+        <p>
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </p>
+    </form>
+</body>
+</html>
